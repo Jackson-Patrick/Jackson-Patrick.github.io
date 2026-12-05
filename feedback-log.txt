@@ -1,0 +1,24 @@
+On Capstone Proposal changed audience to Adult Gamers.
+Capstone Proposal added reasoning for using Roboto Font. 
+Capstone Proposal added device for each amount of padding. 
+Capstone Proposal added information on my accessibility rules.
+Gallery was misspelled in my navigation links on all pages, changed and each page link still works.
+I read the feedback and wrote comments for necessary code. (For Capstone 1)
+Had two H1 and changed the second to H2.
+Fixed about page picture so it isn't blurry.
+Fixed heading levels for timeline.
+Added a second sentence to each list on the timeline.
+Added padding to my container (mostly for the timeline)
+Changed eyebrow text for split images to "Add To Cart".
+Changed eyebrow text for split images to "Checkout".
+Added Roboto font to citations.txt
+Moved div tag so images on gallery page would close when clicked.
+Added  "gallery" id to gallery container on gallery page.
+Changed thumbnail size to aspect ratio 3/4, (better for mobile) cover and width 100% to better fit the page.
+Changed "EZ Games Gallery from h1 to h2.
+Added better captions to each figure on gallery page.
+Fixed citations.txt to make it more clear.
+Added more comments to media.html 
+Added h2 heading for purchasing steps above the ordered list in media.html
+Added captions for the whole video in captions.vtt
+

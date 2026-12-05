@@ -1,0 +1,10 @@
+Built from the ITD 110 CSS Design Template
+I got rid of the try it and the before & after code, swatches and kept the phone menu and navigation. All gallery images are my own. No AI used. I used video mockups and templates in Canva to create a video.
+
+Tool: ChatGPT (OpenAI) Canva
+Prompt: "Create an image for a video games shop for adult gamers. Shop name is EZ Games." "Create a video game shop logo for EZ Games." "Create a simple about us card image for EZ Games." "Create a simple media card image for EZ Games." "Create a simple gallery card image for EZ Games." "Create a simple EZ Games buying steps image. Only step 1" "Create a simple EZ Games buying steps image. Only step 2." "Create a simple EZ Games buying steps image. Only step 3." "create a simple EZ games timeline without words. Leave only EZ games."
+What For:  Generated Hero Image, Website Icon, About Us Image Card, Media Card, Gallery Card, Buying Steps Image 1, Buying Steps Image 2, Buying Steps Image 3. Generated for Timeline image. 
+
+Source: Google Fonts
+Font: Roboto
+Link: https://fonts.google.com/specimen/Roboto

@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EZ Games | Media Page</title>
+    <!--Loads the Roboto font.-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700&display=swap">
+    <!--Links the css stylesheet to html.-->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!--Site Header Section-->
+
+    <header class="site-header">
+        <div class="container site-header__inner">
+
+            <!--Logo + Site name-->
+
+            <a href="index.html" class="logo">
+                <img class="logo__icon" src="images/logo.png"
+                    alt="EZ Games logo: a black and red game controller above silver lettering." width="80" height="40">
+                <span class="logo__text">EZ Games</span>
+            </a>
+
+            <!--Menu Button (For Phones)-->
+
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav"
+                aria-label="Open menu">
+                <!--aria-expanded is for accessibility-->
+                <span class="menu-toggle__bar"></span>
+                <span class="menu-toggle__bar"></span>
+            </button>
+
+            <!--Navigation Section-->
+
+            <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+                <ul class="cluster">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="media.html" aria-current="page">Media</a></li>
+                    <li><a href="contact.html" class="btn btn--small">Contact</a></li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+    <!--Main-->
+
+    <main>
+
+        <!--Page Title-->
+
+        <section class="section section--dark page-title">
+            <div class="container stack center">
+                <p class="eyebrow">EZ Games</p>
+                <h1>Media</h1>
+            </div>
+        </section>
+
+        <!--Media page content goes here.-->
+
+        <!-- My own video. No AI used. -->
+
+        <h1>EZ Games Black Friday Sale</h1>
+        <p>The video shows we are having a black friday sale.</p>
+        <p>Also, it shows some video games that will be available during the sale.</p>
+
+
+        <video controls preload="metadata" poster="images/video-poster.jpg">
+
+        <!--Poster Image-->
+
+        <!--Canva Template Video For Intro -->
+
+        <source src="media/video.mp4" type="video/mp4">
+
+        <track src="media/captions.vtt" kind="captions" srclang="en" label="English" default>
+
+         <!--Caption file-->
+
+        </video>
+
+        <article class="card">
+        <a href="#vid-1">
+
+        <!--Thumbnail Image From Canva Intro -->
+
+        <img src="images/video-poster.jpg" alt="A thumbnail in red letters saying EZ.">
+        <h2>EZ Games Black Friday Sale</h2>
+        </a>
+        <p>Only for this weekend.</p>
+
+        <ul>
+        <li>Black Friday Sale</li>
+        <li>Only For This Weekend</li>
+        <li>Special Discounts</li>
+        </ul>
+
+        <h2>Black Friday Purchasing Steps</h2>
+
+        <ol>
+        <li>Look For Games On Discount</li>
+        <li>Proceed To Checkout</li>
+        <li>Purchase Your Discounted Games</li>
+        </ol>
+
+
+         <div class="container gallery" id="media">
+            <div class="lightbox" id="video-poster">
+            <a href="#vid-1">Close</a></div>
+            <figure>
+            <a href="#video-poster">
+
+            <!--Thumbnail Image From Canva Intro -->
+
+            <img src="images/video-poster.jpg" alt="Image of letters EZ in big red letters.">
+            </a>
+            <figcaption>A screenshot of the video with the letter EZ from EZ Games.</figcaption>
+            </figure>
+         </div>
+
+
+
+        </article>
+
+    </main>
+
+    <!--Footer Section-->
+
+    <footer class="site-footer">
+
+        <div class="container footer__grid">
+
+            <div class="footer__brand stack">
+                <a href="index.html" class="logo footer__logo">
+                    <img class="logo__icon" src="images/logo.png" alt="" width="80" height="40">
+                    <span>EZ Games</span>
+                </a>
+
+                <p>We Sell Games. <br> Find Your New Favorite.</p>
+            </div>
+
+            <!--Links-->
+
+            <nav class="footer__links" aria-label="Footer navigation">
+                <p class="footer__heading">Links</p>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="media.html" aria-current="page">Media</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+
+        </div>
+
+        <!--Bottom Bar-->
+
+        <div class="container footer__bottom">
+            <!--&copy; makes the copyright symbol.-->
+            <p>&copy; 2026 Patrick Jackson. Designed for ITD 110.</p>
+
+            <a href="#top" class="to-top" aria-label="Back to top">
+                <span aria-hidden="true">&uarr;</span>
+            </a>
+        </div>
+
+    </footer>
+
+    <!--Links to the javascript file in the folder.-->
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>

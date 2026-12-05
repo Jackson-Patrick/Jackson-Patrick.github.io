@@ -1,121 +1,242 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About Me Page : CSS</title>
+    <title>EZ Games | Home Page</title>
+    <!--Loads the Roboto font.-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700&display=swap">
+    <!--Links the css stylesheet to html.-->
     <link rel="stylesheet" href="css/style.css">
-
-    <!--link rel links to the stylesheet depending on where you specified.(file location)-->
-
 </head>
-
-<!--Head-->
-
-
 <body>
 
-    <!--Body-->
+    <!--Site Header Section-->
 
     <header class="site-header">
+        <div class="container site-header__inner">
 
-        <h1>Patrick Jackson</h1>
+            <!--Logo + Site name-->
 
-        <p class="tagline">Studying at Northern Virginia Community College.</p>
+            <a href="index.html" class="logo">
+                <img class="logo__icon" src="images/logo.png"
+                    alt="EZ Games logo: a black and red game controller above silver lettering." width="80" height="40">
+                <span class="logo__text">EZ Games</span>
+            </a>
 
-        <!--class assigns the text a group that you can name (like tagline which was written)-->
+            <!--Menu Button (For Phones)-->
 
-        <!--Header-->
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav"
+                aria-label="Open menu">
+                <!--aria-expanded is for accessibility-->
+                <span class="menu-toggle__bar"></span>
+                <span class="menu-toggle__bar"></span>
+            </button>
 
-    </header>
+            <!--Navigation Section-->
 
-    <!--End of header-->
-
-    <main class="container">
-
-        <!--Start of main-->
-
-        <!--class assigns the text a group that you can name (like container which was written)-->
-
-
-        <section>
-
-            <!--Section-->
-
-            <h2>About Me:</h2>
-
-            <!--Intro class-->
-
-            <p class="intro">I'm studying Information Systems Technology at Northern Virginia Community College.</p>
-
-            <!--bolds word with strong tag and a href links to a website.-->
-
-            <p>Starting my <strong>second year </strong> at Northern Virginia Community College.</p>
-            <p>I started attending NOVA last year in 2025.</p>
-            <p>My favorite website to visit is <a href="https://www.reddit.com">Reddit.com</a></p>
-
-            <!-- End of Section-->
-
-        </section>
-
-        <!--Div Card-->
-
-        <div class="card">
-
-            <h3>Facts About Me:</h3>
-
-            <!--Unordered list-->
-
-            <ul>
-                <li>I like to play video games.</li>
-                <li>I play a lot of different genres of video games.</li>
-                <li>Some of my favorite games are Baldurs Gate 3 and Cyberpunk 2077.</li>
-
-            </ul>
-
-            <a class="button" href="mailto:pj47446@email.vccs.edu">Email Me</a>
+            <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+                <ul class="cluster">
+                    <li><a href="index.html" aria-current="page">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="media.html">Media</a></li>
+                    <li><a href="contact.html" class="btn btn--small">Contact</a></li>
+                </ul>
+            </nav>
 
         </div>
+    </header>
 
-        <section>
+    <!--Main-->
 
-            <!--Section-->
+    <main>
 
-            <h2>Goals at NOVA:</h2>
+        <!--Hero (#hook)-->
 
-            <!--Unordered list-->
+        <section class="section section--full section--dark hero" id="hook">
+            <img class="hero__media" src="images/hero-image.png"
+                alt="Inside the EZ Games shop: shelves of video games, accessories and collectibles lit in red, with the EZ Games sign on the back wall."
+                width="1672" height="941">
 
-            <ul>
-                <li>Learn more about new technology.</li>
-                <li>Learn new tools that help create things.</li>
-                <li>Create exciting projects and showcase my abilities.</li>
-            </ul>
+            <div class="hero__overlay"></div>
 
-        
-
+            <div class="container stack center hero__content">
+                <p class="eyebrow">EZ Games</p>
+                <h1 class="hero-title">Decide &amp; Enjoy.</h1>
+                <p class="lead">Look and find something great.</p>
+            </div>
         </section>
 
-        <!--End of section-->
+        <!--End of #hook-->
+
+        <!--Outcomes (#outcomes)-->
+        <!--Keeps the three cards. Use one card to display stuff from gallery and the other to display media from media. The last card has stuff from the about page.-->
+
+        <section class="section" id="outcomes">
+            <div class="container stack">
+
+                <div class="container--narrow stack center reveal">
+                    <p class="eyebrow">What video games will you find?</p>
+                    <h2>Where Video Games Became Our Passion.</h2>
+                </div>
+
+                <div class="grid reveal">
+
+                    <!--Card 1 of 3-->
+
+                    <article class="card">
+                        <div class="card__media">
+                            <img class="card__img" src="images/card-about.png"
+                                alt="EZ Games About Us card. At EZ Games, we're passionate about video games. Our goal is to bring you the latest titles, top-tier accessories, and a welcoming community of gamers. Play, explore, belong."
+                                width="1672" height="941" loading="lazy">
+                        </div>
+
+                        <div class="card__body">
+                            <p class="card__number">01</p>
+                            <h3>About</h3>
+                            <p>Curious about how we started and want to know more?</p>
+                            <a href="about.html">Visit the About page</a>
+                        </div>
+                    </article>
+
+                    <!--Card 2 of 3-->
+
+                    <article class="card">
+                        <div class="card__media">
+                            <img class="card__img" src="images/card-media.png"
+                                alt="EZ Games Media card in red and black with a game controller and a play button."
+                                width="1672" height="941" loading="lazy">
+                        </div>
+
+                        <div class="card__body">
+                            <p class="card__number">02</p>
+                            <h3>Media</h3>
+                            <p>Want to see reviews and content regarding our shop?</p>
+                            <a href="media.html">Visit the Media page</a>
+                        </div>
+                    </article>
+
+                    <!--Card 3 of 3-->
+
+                    <article class="card">
+                        <div class="card__media">
+                            <img class="card__img" src="images/card-gallery.png"
+                                alt="EZ Games Gallery card in red and black with a game controller and a picture icon."
+                                width="1672" height="941" loading="lazy">
+                        </div>
+
+                        <div class="card__body">
+                            <p class="card__number">03</p>
+                            <h3>Gallery</h3>
+                            <p>Find photos of video game cases and fans enjoying their old or new games.</p>
+                            <a href="gallery.html">Visit the Gallery page</a>
+                        </div>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!--End of #outcomes-->
+
+        <!--Steps (#steps)-->
+        <!--Keep #steps to explain the buying process.-->
+
+        <section class="section" id="steps">
+            <div class="container stack-lg">
+
+                <div class="split reveal">
+                    <img class="split__img" src="images/step-1.png"
+                        alt="EZ Games step 1: Browse. Find your game." width="1672" height="941" loading="lazy">
+
+                    <div class="stack">
+                        <p class="eyebrow">Step 1</p>
+                        <h2>Find Your Video Game.</h2>
+                        <p>It is difficult to choose with so many options.</p>
+                    </div>
+                </div>
+
+                <div class="split split--reverse reveal">
+                    <img class="split__img" src="images/step-2.png"
+                        alt="EZ Games step 2: Add to cart. Select and add your game." width="1672" height="941"
+                        loading="lazy">
+
+                    <div class="stack">
+                        <p class="eyebrow">Step 2</p>
+                        <h2>Add To Cart.</h2>
+                        <p>This is the process of buying the game.</p>
+                    </div>
+                </div>
+
+                <div class="split reveal">
+                    <img class="split__img" src="images/step-3.png"
+                        alt="EZ Games step 3: Checkout. Complete your secure payment." width="1672" height="941"
+                        loading="lazy">
+
+                    <div class="stack">
+                        <p class="eyebrow">Step 3</p>
+                        <h2>Checkout.</h2>
+                        <p>Pay with your preferred payment method and take home your new video game or games!</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!--End of #steps -->
 
     </main>
 
-    <!--End of main-->
+    <!--Footer Section-->
 
     <footer class="site-footer">
 
-        <!--footer class is "site-footer"-->
+        <div class="container footer__grid">
 
-        <!--Footer-->
+            <div class="footer__brand stack">
+                <a href="index.html" class="logo footer__logo">
+                    <img class="logo__icon" src="images/logo.png" alt="" width="80" height="40">
+                    <span>EZ Games</span>
+                </a>
 
-        <p> &copy; 2026 Patrick Jackson</p>
+                <p>We Sell Games. <br> Find Your New Favorite.</p>
+            </div>
 
-        <!--&copy; creates the copyright symbol/icon. (Don't forget the semicolon or it won't work!)-->
+            <!--Links-->
+
+            <nav class="footer__links" aria-label="Footer navigation">
+                <p class="footer__heading">Links</p>
+                <ul>
+                    <li><a href="index.html" aria-current="page">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="media.html">Media</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+
+        </div>
+
+        <!--Bottom Bar-->
+
+        <div class="container footer__bottom">
+            <!--&copy; makes the copyright symbol.-->
+            <p>&copy; 2026 Patrick Jackson. Designed for ITD 110.</p>
+
+            <a href="#top" class="to-top" aria-label="Back to top">
+                <span aria-hidden="true">&uarr;</span>
+            </a>
+        </div>
 
     </footer>
 
+    <!--Links to the javascript file in the folder.-->
+
+    <script src="js/script.js"></script>
+
 </body>
-
-<!--End of body-->
-
 </html>
